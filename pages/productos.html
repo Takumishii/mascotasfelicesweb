@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+    <link rel="stylesheet" href="../styles/estilos.css">
+    <link rel="stylesheet" href="../styles/estilostienda.css">
+    <script src="../js/main.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="menu">
+            <ul>
+                <li class="logo-header">
+                    <a href="index.html">
+                        <img src="../img/logo-header.png" alt="Mascotas">
+                    </a>
+                </li>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="adopcion.html">Adopción</a></li>
+                <li><a href="carrito.html">Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Nuestros Productos</h1>
+            </div>
+        </section>
+
+        <section class="categorias">
+            <button onclick="mostrarCategoria('alimentos')">Alimentos</button>
+            <button onclick="mostrarCategoria('juguetes')">Juguetes</button>
+            <button onclick="mostrarCategoria('farmacos')">Fármacos</button>
+        </section>
+
+        <section id="alimentos" class="productos-categoria">
+            <h2>Nuestros Alimentos</h2>
+            <div class="productos-lista">
+                <div class="producto">
+                    <img src="../img/comidagato.jpeg" alt="Producto 1">
+                    <h3>Comida de gato Leonardo</h3>
+                    <p>Comida premium para el gato consentido</p>
+                    <p>Precio: $15.000</p>
+                    <button>Añadir al Carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="../img/raton.jpeg" alt="Producto 2">
+                    <h3>Raton Vivo</h3>
+                    <p>Alimenta a tu reptil con pequeñas presas vivas</p>
+                    <p>Precio: $5.000</p>
+                    <button>Añadir al Carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="../img/grillos.png" alt="Producto 3">
+                    <h3>32 Grillos vivos</h3>
+                    <p>Alimento nutritivo para tu mejor amigo</p>
+                    <p>Precio: $5.000</p>
+                    <button>Añadir al Carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="juguetes" class="productos-categoria" style="display: none;">
+            <h2>Nuestros Juguetes</h2>
+            <div class="productos-lista">
+                <div class="producto">
+                    <img src="../img/pelucheperro.webp" alt="Juguete 1">
+                    <h3>Peluche para perros</h3>
+                    <p>Un juguete suave y divertido para tus perritos</p>
+                    <p>Precio: $7.000</p>
+                    <button>Añadir al Carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="../img/igluhamster.png" alt="Juguete 2">
+                    <h3>Iglú para hamster</h3>
+                    <p>Un iglú en el que puedes meter a tu raton</p>
+                    <p>Antes que se lo coma botas la boa</p>
+                    <p>Precio: $10.000</p>
+                    <button>Añadir al Carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="../img/juegueteaves.png" alt="Juguete 3">
+                    <h3>Juguete para aves</h3>
+                    <p>Un juguete de cuerda y bloques para tu loro</p>
+                    <p>(Cuidado con botas)</p>
+                    <p>Precio: $12.000</p>
+                    <button>Añadir al Carrito</button>
+                </div>
+            </div>
+        </section>
+        <section id="farmacos" class="productos-categoria" style="display: none;">
+            <h2>Nuestros Fármacos</h2>
+            <div class="productos-lista">
+                <div class="producto">
+                    <img src="../img/antiparasitarioperro.webp" alt="Fármaco 1">
+                    <h3>Antiparasitario</h3>
+                    <p>Mantén a tu mascota libre de parásitos y pulgas</p>
+                    <p>Precio: $13.000</p>
+                    <button>Añadir al Carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="../img/cremacobayos.webp" alt="Fármaco 2">
+                    <h3>Crema reparadora</h3>
+                    <p>Crema para el cuidado de la piel de tu mascota peluda</p>
+                    <p>(Especialmente para cobayos)</p>
+                    <p>Precio: $8.000</p>
+                    <button>Añadir al Carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="../img/naxpetketoprofeno.webp" alt="Fármaco 3">
+                    <h3>Naxpet Ketoprofeno</h3>
+                    <p>Analgesico antipiretico y antiinflamatorio</p>
+                    <p>Precio: $11.000</p>
+                    <button>Añadir al Carrito</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Mascotas Felices - Todos los derechos reservados.</p>
+        <p>Contacto:</p>
+        <p>Telefono 5 72 45 00 00</p>
+        <p>Correo mascotasfelices@contacto.cl</p>
+        <p>Síguenos en nuestras redes sociales:</p>
+        <a href="https://www.instagram.com/therock/?hl=es" target="_blank">
+            <img src="../img/instagram-icon.png" alt="Instagram">
+        </a>
+    </footer>
+</body>
+</html>
